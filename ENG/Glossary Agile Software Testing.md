@@ -1,0 +1,57 @@
+
+# *
+- **3C Model**: A model devised by Ron Jeffries to describe the structure and collaborative life cycle of a User Story, based on three fundamental components: the *Card*, the *Conversation*, and finally *Confirmation*.
+# A
+- **Acceptance Criterion**: Represents the verifiable pass or fail conditions associated with a specific User Story, defining what must be achieved for the story to be considered complete.
+- **Agile**: A group of software development life cycle models based on iterative and incremental development, in which requirements and solutions evolve through collaboration between self-organizing, cross-functional teams.
+- **Agile Manifesto**: A declaration of the values that underpin Agile software development.
+# B
+- **Backlog Refinement**: A continuous activity of reviewing, updating, and evolving the Product Backlog at each Sprint, during which the Product Owner and the team collaborate to clarify the details of the highest-priority items, break down larger Epics or User Stories, define acceptance criteria, and update estimates and priorities in preparation for subsequent iterations.
+# D
+- **Daily Scrum**: A daily meeting of fixed but short duration in which Agile team members synchronize on progress toward the Sprint Goal and plan work for the following hours.
+- **Definition of Done**: The set of generic and specific conditions, agreed with stakeholders, that allow a process or work item such as a User Story, a Sprint, or a Product Increment to be officially considered complete.
+- **Definition of Ready**: The set of generic and specific conditions that allow a process to proceed with a defined activity, such as starting a test phase or adding a User Story to a Sprint.
+# E
+- **Epic**: A large User Story that cannot be released as defined within a single iteration, or that is broad enough to be split into multiple smaller, manageable User Stories.
+- **Extreme Programming**: A software engineering methodology used within Agile software development, where the fundamental practices are: pair programming, extensive code reviews, unit testing of all code, simplicity and clarity in the code.
+# I
+- **INVEST**: An acronym coined by Bill Wake used in Agile projects to verify and ensure that a User Story is well formulated and ready to be developed and tested. According to this criterion, every User Story should be *Independent*, *Negotiable*, *Valuable*, *Estimable*, *Small*, *Testable*.
+# K
+- **Kanban**: A visual management approach for Agile software development that aims to optimize workflow through three main practices: visualizing the process on a board (*Kanban board*), limiting work in progress (*Work-In-Progress*), and managing lead times.
+- **Kanban Board**: A physical or digital visual tool used to represent and manage a team's workflow. It is divided into columns corresponding to the different stations or phases of the process, for example: *To Do*, *In Development*, *In Test*, *Done*, within which work items or tasks are moved as cards, often applying work-in-progress limits for each column.
+- **Kanban Card**: A physical or digital visual element that represents a single unit of work such as a User Story or a Task within a Kanban Board. The card carries the essential information for managing and tracking the activity along the flow, such as description, assignee, priority, any blockers, or time metrics, and is moved from one column to another as it advances through the different phases of the process.
+# L
+- **Lead Time**: The total time elapsed from the moment a work item such as a request, a User Story, or a Task enters the workflow or is placed on a Kanban Board until the moment it is fully completed and delivered to the customer.
+# P
+- **Pair-programming**: A software development practice in which two developers work together on the same code at a single workstation. One writes the code while the other observes, reviews every line in real time, and thinks about the overall strategy, regularly swapping roles.
+- **Pair-testing**: A testing approach in which two testers collaborate simultaneously on testing a work product to find defects. They typically share a single workstation and take turns at the controls during test execution.
+- **Planning Poker**: A consensus-based estimation technique, primarily used to estimate the effort or relative size of User Stories in Agile software development. It is a variant of the Wideband Delphi method that uses a deck of cards with values (often based on the Fibonacci sequence or Story Points) representing the team's estimation units.
+- **Product Backlog**: An ordered and dynamic list of everything that needs to be built or improved in the product, such as new features, requirements, defect fixes, or technical activities, managed and prioritized by the Product Owner based on business value and risk.
+- **Product Increment**: The sum of all Product Backlog items completed during a Sprint and integrated with the value of the increments produced in all previous Sprints. It represents a working, verified, and potentially releasable version of the product, which must satisfy the Definition of Done agreed upon by the team.
+- **Product Owner**: One of the three fundamental roles of the Scrum framework, responsible for maximizing the value of the product built by the team. They represent the interests of the customer and stakeholders, define and prioritize Product Backlog items, and decide when and what to release.
+# R
+- **Release Planning**: A high-level planning activity that looks at the entire release cycle of a product, defining the release objectives, which features to build, expected timelines, budget, overall risks, and the general testing approach before individual iterations begin.
+# S
+- **Scrum**: An iterative incremental framework for managing projects, commonly used in Agile software development.
+- **Scrum Master**: One of the three fundamental roles of the Scrum framework, responsible for ensuring that the team understands and correctly applies the values, principles, and practices of Scrum. They act as a *Servant Leader* and process facilitator, removing obstacles that slow down work, protecting the team from external interference, and fostering self-organization and continuous improvement.
+- **Session-Based Test Management**: A method for measuring and managing *session-based testing*, used to structure, monitor, and report on exploratory testing.
+- **Sit-together**: A fundamental Extreme Programming practice in which all Agile team members (including testers, developers, and the Product Owner) work in the same open physical area. This setup optimizes direct face-to-face communication, fosters rapid and informal exchange of information, and reduces waiting times for resolving doubts or defects.
+- **Slack**: A fundamental Extreme Programming practice that consists of intentionally allowing a margin of free time or low-priority (non-critical) tasks within each development cycle (weekly or quarterly). This buffer allows the team to absorb unforeseen delays, avoid work overload, keep commitments made for the iteration, and devote time to continuous improvement or technical debt reduction.
+- **Sprint**: A fixed-duration iterative development cycle, typically ranging from one to four weeks, used in the Scrum framework. Within each Sprint, the cross-functional team plans, develops, tests, and integrates a subset of functionality to produce a potentially releasable product increment.
+- **Sprint Backlog**: The set of Product Backlog items (typically User Stories) selected for the current Sprint, together with the breakdown into Tasks needed to implement, test, and deliver a working product Increment in accordance with the Definition of Done. It is managed and continuously updated by the team during the iteration to monitor work progress.
+- **Sprint Board**: A physical or digital visual tool used in Scrum teams to represent and monitor in real time the progress of User Stories and their related Tasks selected in the Sprint Backlog during the current iteration. It is divided into columns reflecting the workflow state, for example *To Do*, *In Progress*, *In Test*, *Done*, along which cards move as development and verification activities proceed.
+- **Sprint Goal**: A single, coherent objective collaboratively defined by the Scrum team during Sprint Planning, which summarizes the business purpose and the value that the product Increment must provide at the end of the iteration.
+- **Sprint Planning**: A fixed-duration event that opens each Sprint, during which the entire Scrum team collaborates with the Product Owner to select the highest-priority items from the Product Backlog, define their details, and break them down into estimated **Tasks** within the Sprint Backlog, establishing what can be built and tested in the upcoming iteration.
+- **Sprint Retrospective**: A meeting held at the end of an iteration during which team members evaluate how the work went (people, relationships, processes, and tools), identify what worked well and what can be improved, and define concrete actions to apply in subsequent iterations.
+- **Sprint Review**: A fixed-duration meeting held at the end of each Sprint, during which stakeholders examine the product Increment produced (often through a practical demonstration of working software) and adapt the Product Backlog if necessary.
+- **Story Point**: A relative and arbitrary unit of measure used in Agile teams to estimate the overall *effort* required to implement and test a User Story (or another backlog item).
+# T
+- **Task**: An elementary, well-defined, and estimable unit of work, generally completable in a few hours or at most a day, into which a User Story is broken down during iteration planning. Tasks represent the concrete technical and operational steps (such as analysis, development, automated testing, or review) that team members must perform to bring the User Story to the Done state.
+- **Timeboxing**: A time planning and management technique used in Agile software development that consists of assigning a fixed, predetermined maximum time limit to an activity, event, or iteration. When the set time expires, the activity stops regardless of whether all planned work is complete, thereby fixing time and resources while leaving scope flexible based on priorities.
+# U
+- **User Story**: A high-level user or business requirement commonly used in Agile software development. It typically consists of a short narrative description expressed in common or business language that captures a required functionality from the user's perspective, the related expected benefit (the reason), any non-functional requirements, and the acceptance criteria.
+# V
+- **Value Stream**: The complete sequence of activities and phases needed to design, develop, test, and deliver a product, feature, or service to the customer, transforming an initial idea or request into actual value.
+# W
+- **Whole-Team**: A practice originating from Extreme Programming in which all members with the knowledge and skills needed to ensure the project's success are involved, including testers, developers, and customer/business representatives. According to this approach, every team member with the appropriate skills can perform any activity, and the entire team collectively shares responsibility for product quality.
+- **Work-In-Progress Limit**: The maximum number of work items that can be managed simultaneously within a given phase or column of a Kanban Board.
