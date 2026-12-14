@@ -5,25 +5,25 @@ The fundamental Testing techniques applied during the development of a Software 
 
 ```mermaid
 flowchart LR
-    subgraph BB ["Tecniche black-box"]
+    subgraph BB ["Black-box techniques"]
         direction TB
-        BB1["Partizionamento di equivalenza"]
-        BB2["Analisi dei valori limite"]
-        BB3["Testing della tabella delle decisioni"]
-        BB4["Testing delle transizioni di stato"]
+        BB1["Equivalence partitioning"]
+        BB2["Boundary value analysis"]
+        BB3["Decision table testing"]
+        BB4["State transition testing"]
     end
 
-    subgraph WB ["Tecniche white-box"]
+    subgraph WB ["White-box techniques"]
         direction TB
-        WB1["Testing delle istruzioni"]
-        WB2["Testing dei rami"]
+        WB1["Statement testing"]
+        WB2["Branch testing"]
     end
 
-    subgraph EB ["Tecniche basate sull'esperienza"]
+    subgraph EB ["Experience-based techniques"]
         direction TB
-        EB1["Error Guessing"]
-        EB2["Testing esplorativo"]
-        EB3["Testing Checklist-Based"]
+        EB1["Error guessing"]
+        EB2["Exploratory testing"]
+        EB3["Checklist-based testing"]
     end
 
     style BB fill:none,stroke:#0284c7,stroke-width:2px,color:#0f172a
